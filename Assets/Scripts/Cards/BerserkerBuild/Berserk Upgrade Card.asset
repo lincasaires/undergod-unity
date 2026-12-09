@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1d592c3ca1ce6743a33039cc53f8ab8, type: 3}
+  m_Name: Berserk Upgrade Card
+  m_EditorClassIdentifier: 
+  build: 5
+  cardBuildName: Berserker
+  cardName: Wrathful
+  cardDescription: While you are in Berserk mode, you will deal an additional {valueToIncrease}%
+    global damage
+  cardDescriptionPtBr: Enquanto estiver em modo Berserk, causa {valueToIncrease}%
+    mais dano global
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: d40d5ee242e91824a83d93998cf44b5c, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 0e83397ee9e05234fb475c255283588b, type: 2}
+    operation: 2
+    requiredActivations: 7
+  - card: {fileID: 11400000, guid: 0df353bb317d02d4a9c8aa9bf7e32b16, type: 2}
+    operation: 2
+    requiredActivations: 4
+  percentageToIncrease: 50

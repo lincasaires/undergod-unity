@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04d78fc11c0678d4fb6c0704edeb00a4, type: 3}
+  m_Name: Pentagram Skill
+  m_EditorClassIdentifier: 
+  name: Pentagram
+  description: 
+  cooldownTime: 10
+  activeTime: 10
+  controlIndex: 10
+  unlockerBoss: 11
+  skillKey: 323
+  defaultSkillKey: 323
+  isEnabled: 0
+  isEnabledOnce: 0
+  isFixed: 0
+  sprite: {fileID: 21300000, guid: 5aed8375b5cbe784e98b1f2de27cbd1d, type: 3}
+  skillBar: {fileID: 0}
+  activeSkillBar: {fileID: 0}
+  loadingSkillBar: {fileID: 0}
+  pentagramPrefab: {fileID: 4967796705418592186, guid: faeaf5f095ca64e41aea520911ad5b7e, type: 3}

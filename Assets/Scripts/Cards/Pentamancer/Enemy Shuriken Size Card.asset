@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfd6f793578622c46a0f5daa2f0fc796, type: 3}
+  m_Name: Enemy Shuriken Size Card
+  m_EditorClassIdentifier: 
+  build: 15
+  cardBuildName: Pentamancer
+  cardName: Metamorphosis Size
+  cardDescription: 'Increases the radius of pentagrams summoned by slain enemies
+
+
+    (+{valueToIncrease}r)
+
+    {currentValue}r
+    -> {nextValue}r'
+  cardDescriptionPtBr: 'Aumenta o raio dos pentagramas invocados por inimigos mortos
+
+
+    (+{valueToIncrease}r)
+
+    {currentValue}r
+    -> {nextValue}r'
+  chance: 19
+  maxActivations: 2
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 8f7a9cb4ebe14794f9a3718165a66e8e, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: e8744ea72baee79469c3bddfd2017cf3, type: 2}
+    operation: 2
+    requiredActivations: 0
+  sizeToIncrease: 0.5

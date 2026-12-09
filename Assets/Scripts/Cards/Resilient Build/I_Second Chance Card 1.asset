@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9a591d2fe2b4aa4c9d737c43f6d6219, type: 3}
+  m_Name: I_Second Chance Card 1
+  m_EditorClassIdentifier: 
+  build: 12
+  cardBuildName: Resilient
+  cardName: 'Second Chance '
+  cardDescription: 'Gain +{valueToIncrease}% chance to not die when taking fatal
+    damage If you survive, the chance will be reduced by -100%
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}%
+    -> {nextValue}%'
+  cardDescriptionPtBr: "Ganha +{valueToIncrease}% de chance de n\xE3o morrer ao receber
+    um dano fatal. Caso voc\xEA sobreviva, a chance ser\xE1 reduzida em -100%\n\n(+{valueToIncrease}%)\n{currentValue}%
+    -> {nextValue}%"
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 7c7f5e7819757644d83b8fb0fb9afc4f, type: 2}
+    operation: 2
+    requiredActivations: 0
+  chanceToAdd: 30

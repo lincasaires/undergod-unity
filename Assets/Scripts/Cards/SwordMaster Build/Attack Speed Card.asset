@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52636f50f47d1d14ead46901d0c47dcf, type: 3}
+  m_Name: Attack Speed Card
+  m_EditorClassIdentifier: 
+  build: 14
+  cardBuildName: Sword Master
+  cardName: Attack Speed
+  cardDescription: Increases the Sword's attack speed
+  cardDescriptionPtBr: Aumenta a velocidade de ataque da espada
+  chance: 50
+  maxActivations: 8
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 29fe3b20b2c54e241a59bfff6f84af80, type: 2}
+    operation: 2
+    requiredActivations: 0
+  cooldownToDecrease: 0.03

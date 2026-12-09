@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9039b90c164f4ce4cbd07ae57b514b9f, type: 3}
+  m_Name: Mighty
+  m_EditorClassIdentifier: 
+  name: Mighty
+  description: Massively increases the damage
+  descriptionPtBr: Aumenta absurdamente o dano
+  cooldownTime: 20
+  activeTime: 20
+  controlIndex: 13
+  unlockerBoss: 98
+  skillKey: 97
+  defaultSkillKey: 101
+  isEnabled: 0
+  isEnabledOnce: 0
+  isFixed: 0
+  sprite: {fileID: 21300000, guid: 71c53e603189b9d488c8a6a426645a37, type: 3}
+  skillBar: {fileID: 0}
+  activeSkillBar: {fileID: 0}
+  loadingSkillBar: {fileID: 0}
+  percentDamageToincrease: 1000

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f31b111d77e0b7e48bb0d1d1748c34dd, type: 3}
+  m_Name: Laser Duration Card
+  m_EditorClassIdentifier: 
+  build: 8
+  cardBuildName: Photon Blaster
+  cardName: Increase Laser Duration
+  cardDescription: 'Increases the duration of summoned laser eyes
+
+
+    (+{valueToIncrease}s)
+
+    {currentValue}s
+    -> {nextValue}s'
+  cardDescriptionPtBr: "Aumenta a dura\xE7\xE3o dos olhos laser invocados\n\n(+{valueToIncrease}s)\n{currentValue}s
+    -> {nextValue}s"
+  chance: 30
+  maxActivations: 3
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: dead3c65f8d85bd4cbbe3ced9a449f9c, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 9cdb712c1d2bc8a4b8a1b3fced210866, type: 2}
+    operation: 2
+    requiredActivations: 0
+  durationToIncrease: 2

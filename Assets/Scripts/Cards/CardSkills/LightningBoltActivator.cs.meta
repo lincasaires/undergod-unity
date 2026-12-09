@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 265cc7ba878756147bfb1a91375c4e8e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - shockWaveEffect: {fileID: 7527029809139899551, guid: ff89d6e7454656c4da6e71f4ab6d90a6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

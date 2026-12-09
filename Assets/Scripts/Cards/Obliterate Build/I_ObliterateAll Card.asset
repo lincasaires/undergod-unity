@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bc1d6a89c6f30e408219283fa787843, type: 3}
+  m_Name: I_ObliterateAll Card
+  m_EditorClassIdentifier: 
+  build: 20
+  cardBuildName: Obliterator
+  cardName: Armagedom
+  cardDescription: Obliterate all living enemies around you
+  cardDescriptionPtBr: Oblitera todos os inimigos ao redor do personagem
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 4feb4a8f76d600d4eaa8145ee394aca9, type: 2}
+    operation: 2
+    requiredActivations: 0
+  radius: 2000

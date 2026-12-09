@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f74deabc1470c34aa131c17b0a91270, type: 3}
+  m_Name: B_Resilient Card
+  m_EditorClassIdentifier: 
+  build: 12
+  cardBuildName: Resilient
+  cardName: 'Resilience '
+  cardDescription: 'Increases the invulnerability time after taking a hit
+
+
+    (+{valueToIncrease}s)
+
+    {currentValue}s
+    -> {nextValue}s'
+  cardDescriptionPtBr: "Aumenta o tempo de invulnerabilidade ap\xF3s receber um hit\n\n(+{valueToIncrease}s)\n{currentValue}s
+    -> {nextValue}s"
+  chance: 29
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards: []
+  aditionalInvulnerabilityTime: 0.5

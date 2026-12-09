@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adb3dbb0a3858dc4e912c55fa69cfe06, type: 3}
+  m_Name: I_Cross Obliterate Card
+  m_EditorClassIdentifier: 
+  build: 22
+  cardBuildName: Fake Prophet
+  cardName: 'Obliterating Cross '
+  cardDescription: 'Increases the chance of casting Obliterate when hitting the
+    fake cross with the Sword
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}% ->
+    {nextValue}%'
+  cardDescriptionPtBr: 'Aumenta a probabilidade de invocar Obliterate ao atingir
+    a cruz falsa com a espada
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}% ->
+    {nextValue}%'
+  chance: 100
+  maxActivations: 35
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 57e607603a6eb2a408f843363058e770, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 1

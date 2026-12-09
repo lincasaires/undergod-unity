@@ -1,0 +1,579 @@
+fileFormatVersion: 2
+guid: 4485d97a32b764a44bdcbbd5b11aec76
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Capa_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 5092
+        width: 733
+        height: 822
+      alignment: 9
+      pivot: {x: 0.8574381, y: 0.9658465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf26f071f8aef0409f7c6a82df9117a
+      internalID: -301998988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 5124
+        width: 733
+        height: 791
+      alignment: 9
+      pivot: {x: 0.85743785, y: 0.96711725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fffc8de259033a149b51e66e3b04aad1
+      internalID: 444429848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 5124
+        width: 733
+        height: 791
+      alignment: 9
+      pivot: {x: 0.86049277, y: 0.9642863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 929365db7ec14604c863955f5dc19e84
+      internalID: -824930725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 4191
+        width: 681
+        height: 771
+      alignment: 9
+      pivot: {x: 0.7186394, y: 0.9273911}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce0860ffad6f364cbc406505a75f87f
+      internalID: 652180551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 4191
+        width: 628
+        height: 766
+      alignment: 9
+      pivot: {x: 0.77207255, y: 0.92062116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734ebef6393d70d479e6779ddf6bbf68
+      internalID: 1665053918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 4191
+        width: 630
+        height: 766
+      alignment: 9
+      pivot: {x: 0.7712088, y: 0.92062116}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56410ebf40e4d7143af7e51fa97510d0
+      internalID: 2102370240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3066
+        width: 725
+        height: 846
+      alignment: 9
+      pivot: {x: 0.85737765, y: 0.96759826}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d0761bab6675248963fc57a8be24c0
+      internalID: 404026235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 3066
+        width: 727
+        height: 846
+      alignment: 9
+      pivot: {x: 0.8563944, y: 0.96486366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc8b6ad7b3dcdc489dbf19817cf2268
+      internalID: 99927591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 3087
+        width: 736
+        height: 824
+      alignment: 9
+      pivot: {x: 0.8583228, y: 0.9660452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7649b6437a3550439cc6b675878635e
+      internalID: 1374238854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 2141
+        width: 567
+        height: 817
+      alignment: 9
+      pivot: {x: 0.8659161, y: 0.92722785}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d388614940fea5b4ba799e33a7838759
+      internalID: -273489712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 2141
+        width: 567
+        height: 817
+      alignment: 9
+      pivot: {x: 0.8616114, y: 0.93320316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a11dc9864bb2746909e47c52cda0b7
+      internalID: -1213415743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 2188
+        width: 684
+        height: 770
+      alignment: 9
+      pivot: {x: 0.717681, y: 0.92477584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2633b61efdde1c4688e08a321275cdd
+      internalID: -914607952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1117
+        width: 731
+        height: 790
+      alignment: 9
+      pivot: {x: 0.8607736, y: 0.96853256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6035a6292deab434e9c9edb9d7a48bc4
+      internalID: -569850441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1029
+        width: 681
+        height: 882
+      alignment: 9
+      pivot: {x: 0.8498946, y: 0.9668729}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edfc369bc69670458ce42e8c2f106eb
+      internalID: -1220476149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 1029
+        width: 681
+        height: 882
+      alignment: 9
+      pivot: {x: 0.8464976, y: 0.9694957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62101a3a45c3f864b8ece3b177a2b694
+      internalID: -371165870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 183
+        width: 631
+        height: 767
+      alignment: 9
+      pivot: {x: 0.7669103, y: 0.92325467}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b74912ac9f36a46a93a7ad87786981
+      internalID: -732837192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 116
+        width: 595
+        height: 839
+      alignment: 9
+      pivot: {x: 0.852799, y: 0.9305713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708bec72f904fae48b8b765c33da48b6
+      internalID: -1587857809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa_Spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 116
+        width: 595
+        height: 839
+      alignment: 9
+      pivot: {x: 0.8486968, y: 0.9363898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214fbb5252a7c2f45832737262d9ecbf
+      internalID: 460481000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Capa_Spritesheet_0: -301998988
+      Capa_Spritesheet_1: 444429848
+      Capa_Spritesheet_10: -1213415743
+      Capa_Spritesheet_11: -914607952
+      Capa_Spritesheet_12: -569850441
+      Capa_Spritesheet_13: -1220476149
+      Capa_Spritesheet_14: -371165870
+      Capa_Spritesheet_15: -732837192
+      Capa_Spritesheet_16: -1587857809
+      Capa_Spritesheet_17: 460481000
+      Capa_Spritesheet_2: -824930725
+      Capa_Spritesheet_3: 652180551
+      Capa_Spritesheet_4: 1665053918
+      Capa_Spritesheet_5: 2102370240
+      Capa_Spritesheet_6: 404026235
+      Capa_Spritesheet_7: 99927591
+      Capa_Spritesheet_8: 1374238854
+      Capa_Spritesheet_9: -273489712
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 697ef5d77d4d76442ad4832c1199de36, type: 3}
+  m_Name: Buy_Pentagram
+  m_EditorClassIdentifier: 
+  build: 19
+  cardBuildName: Soul Reaper
+  cardName: Pentamancer
+  cardDescription: Unlocks {skillToBuy} ability permanently
+  cardDescriptionPtBr: Desbloqueia a habilidade {skillToBuy} permanentemente
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 0
+  isInfinity: 0
+  preRequisiteCards: []
+  baseSoulCost: 10000
+  cardImage: {fileID: 805765454, guid: 6c03a5108fc444947aff95b0ccea726b, type: 3}
+  cardMaterial: {fileID: 2100000, guid: 6638c6d46846a66479a216cfa206cdd5, type: 2}
+  skillToBuy: {fileID: 11400000, guid: 854a4cea986183f4699864ae232ad9b3, type: 2}

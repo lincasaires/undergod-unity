@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8c48d38b14e82147b6722f89bd8f435, type: 3}
+  m_Name: UpgradeInfernoQuill
+  m_EditorClassIdentifier: 
+  build: 16
+  cardBuildName: Inferno Wings
+  cardName: Piercing Quill
+  cardDescription: 'Shards will hit more times before being destroyed
+
+
+    (+{valueToIncrease})
+
+    {currentValue}
+    -> {nextValue}'
+  cardDescriptionPtBr: "Os fragmentos incandescentes atingir\xE3o mais vezes antes
+    de serem destru\xEDdos\n\n(+{valueToIncrease})\n{currentValue} -> {nextValue}"
+  chance: 15
+  maxActivations: 7
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f590a3b769131314b90f375f8b03c382, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 32b85274a09d43b46bdef125afa8386e, type: 2}
+    operation: 2
+    requiredActivations: 0
+  qntToIncrease: 1

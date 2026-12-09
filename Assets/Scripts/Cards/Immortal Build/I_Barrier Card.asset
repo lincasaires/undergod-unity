@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 021e7b1ad62dd8c48a8830bd461bb95d, type: 3}
+  m_Name: I_Barrier Card
+  m_EditorClassIdentifier: 
+  build: 9
+  cardBuildName: Immortal
+  cardName: 'Barrier '
+  cardDescription: The next hit you take will deal no damage
+  cardDescriptionPtBr: "O pr\xF3ximo golpe n\xE3o causar\xE1 dano a voc\xEA"
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 896adb396d9501645a1c3f3dc523af03, type: 2}
+    operation: 2
+    requiredActivations: 0
+  barrierQnt: 1

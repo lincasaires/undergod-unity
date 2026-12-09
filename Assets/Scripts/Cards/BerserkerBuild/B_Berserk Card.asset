@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8764702c3ce747b49817f08af7e0c70f, type: 3}
+  m_Name: B_Berserk Card
+  m_EditorClassIdentifier: 
+  build: 5
+  cardBuildName: Berserker
+  cardName: Berserk Mode
+  cardDescription: 'Increases post-death survival duration
+
+
+    (+{valueToIncrease}s)
+
+    {currentValue}s
+    -> {nextValue}s'
+  cardDescriptionPtBr: "Aumenta o tempo de sobrevida ap\xF3s morrer\n\n(+{valueToIncrease}s)\n{currentValue}s
+    -> {nextValue}s"
+  chance: 50
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards: []
+  berserkTime: 10

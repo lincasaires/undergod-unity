@@ -1,0 +1,58 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+/[Pp]rofilerCaptures/
+
+# IDE and generated project files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.csproj.user
+
+# Unity package and build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.dSYM/
+sysinfo.txt
+crashlytics-build.properties
+
+# Plastic SCM and preserved metadata from the former nested Git repository
+.plastic/
+/ignore.conf
+/.git-scripts-backup/
+/PSDs/
+/Tumblr/
+
+# Private/local files
+*.private
+*.private.*
+
+# Addressables generated data
+/Assets/StreamingAssets/aa/
+/Assets/AddressableAssetsData/*/*.bin*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

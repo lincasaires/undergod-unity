@@ -1,0 +1,17 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BarsManager : MonoBehaviour
+{
+
+
+
+    void LateUpdate()
+    {
+        if (PlayerManager.instance.isDead || UndestructableGameManager.instance.isRecordingMode)
+        {
+            gameObject.SetActive(false);
+        }
+    }
+}

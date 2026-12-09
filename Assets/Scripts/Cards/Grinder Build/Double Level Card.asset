@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9d355b171af772408d4ec0f1886086c, type: 3}
+  m_Name: Double Level Card
+  m_EditorClassIdentifier: 
+  build: 7
+  cardBuildName: Grinder
+  cardName: Double Level
+  cardDescription: Whenever you gain a level, you gain another level
+  cardDescriptionPtBr: "Sempre que subir de n\xEDvel, ganhar\xE1 mais um n\xEDvel"
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 15bc09c040ea1b043b03e35de04b92a3, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: eae75b96a3b4d74499cc9f8da80fc781, type: 2}
+    operation: 2
+    requiredActivations: 7
+  - card: {fileID: 11400000, guid: 5bb34c3d56190604491adb02839096e3, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: 1a1eec86b692b47448875358e6207048, type: 2}
+    operation: 2
+    requiredActivations: 2

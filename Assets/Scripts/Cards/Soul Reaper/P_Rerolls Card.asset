@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 111b7686acacc1942804f59daffe9756, type: 3}
+  m_Name: P_Rerolls Card
+  m_EditorClassIdentifier: 
+  build: 19
+  cardBuildName: Soul Reaper
+  cardName: Rerolls
+  cardDescription: 'Permanently increases the number of card rerolls by +{valueToIncrease}
+
+
+    {currentValue}
+    -> {nextValue}'
+  cardDescriptionPtBr: 'Aumenta permanentemente o n\xFAmero de rerolls de cartas em +{valueToIncrease}
+
+
+    {currentValue}
+    -> {nextValue}'
+  chance: 4
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 0
+  preRequisiteCards: []
+  baseSoulCost: 100
+  cardImage: {fileID: -636575718, guid: 6c03a5108fc444947aff95b0ccea726b, type: 3}
+  cardMaterial: {fileID: 2100000, guid: 491e813b2f66b8e47a81963ef8630e7b, type: 2}
+  valueToIncrease: 2

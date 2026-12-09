@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcfb408812a3db14dae4f74c7cc41598, type: 3}
+  m_Name: Increase Ultimate Card
+  m_EditorClassIdentifier: 
+  build: 21
+  cardBuildName: Spider Goat
+  cardName: Banquet
+  cardDescription: 'While trapped in the web, you gain +{valueToIncrease}% global
+    damage
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}% -> {nextValue}%'
+  cardDescriptionPtBr: "Enquanto estiver preso na teia, ganhar\xE1 +{valueToIncrease}%
+    de dano global\n\n(+{valueToIncrease}%)\n{currentValue}% -> {nextValue}%"
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 4bdfe2deba5b4f14db4c3dfa94afe113, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 10

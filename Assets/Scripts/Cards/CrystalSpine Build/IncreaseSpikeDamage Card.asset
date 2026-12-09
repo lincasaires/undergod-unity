@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7041364da9971b40a02e9b4a4d8e3ad, type: 3}
+  m_Name: IncreaseSpikeDamage Card
+  m_EditorClassIdentifier: 
+  build: 18
+  cardBuildName: Dreadspine
+  cardName: Sharp Spine
+  cardDescription: 'Increases Dreadspine''s damage
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}%
+    -> {nextValue}%'
+  cardDescriptionPtBr: 'Aumenta o dano da Dreadspine
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}%
+    -> {nextValue}%'
+  chance: 25
+  maxActivations: 3
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f653fd69c58f9c045bd6bbb82dce5917, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 73d0a1d6b8cfe674ab8121d3afd1e335, type: 2}
+    operation: 2
+    requiredActivations: 2
+  percentageToIncrease: 100

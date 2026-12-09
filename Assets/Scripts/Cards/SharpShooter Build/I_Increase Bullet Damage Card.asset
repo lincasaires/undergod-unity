@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0251f5c533c4be74facbe1fa31637f68, type: 3}
+  m_Name: I_Increase Bullet Damage Card
+  m_EditorClassIdentifier: 
+  build: 6
+  cardBuildName: Sharp Shooter
+  cardName: Increase Spark's Damage
+  cardDescription: Increases bullet damage by 100% of its base value
+  chance: 0
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: ee6f389015550ea44b0746e9a8812ec0, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 100

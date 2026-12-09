@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - PlayerSword
+  - FlyEnemy
+  - LightningBolt
+  - GroundEnemy
+  - PlayerBullet
+  - PlayerExplosion
+  - EnemyTakeDamageCollider
+  - EnemyWeaponCollider
+  - EnemyDealDamageCollider
+  - PlayerSpikes
+  - PlayerMissile
+  - LaserBeam
+  - ShockWave
+  - Shuriken
+  - BloodWeapon
+  - LaserSkill
+  - VampireWeapon
+  - SwordSlash
+  - Iron
+  - Cross
+  - ShurikenUlt
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Enemy
+  - Player
+  - PlayerWeapon
+  - OnlyPlayerWall
+  - BackGround
+  - Foreground
+  - PlayerGroundCollider
+  - PlayerTakeDamageCollider
+  - EnemyGroundCollider
+  - BulletGround
+  - PlayerBullet
+  - Item
+  - PlayerTakeItem
+  - EnemyShockWaveColldier
+  - ShockWave
+  - BurningGround
+  - EnemyWeb
+  - Cape
+  - PlayerVolumeCollider
+  - MouseCursor
+  - Cross
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 726153949
+    locked: 0
+  - name: FrontOfBg
+    uniqueID: 3197446285
+    locked: 0
+  - name: BosonBoxBg
+    uniqueID: 2447869921
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Spikes
+    uniqueID: 2215845129
+    locked: 0
+  - name: Player
+    uniqueID: 1960074291
+    locked: 0
+  - name: LightningBolt
+    uniqueID: 3768331365
+    locked: 0
+  - name: Particles
+    uniqueID: 1504312637
+    locked: 0
+  - name: UnlitParticles
+    uniqueID: 4273279293
+    locked: 0
+  - name: Slash
+    uniqueID: 553444249
+    locked: 0
+  - name: Helmet
+    uniqueID: 2103736645
+    locked: 0
+  - name: BosonBoxFg
+    uniqueID: 1092637077
+    locked: 0
+  - name: Foreground
+    uniqueID: 3182165267
+    locked: 0
+  - name: Card
+    uniqueID: 1694108519
+    locked: 0
+  - name: CameraSortingLayer
+    uniqueID: 119675919
+    locked: 0
+  - name: UI Camera
+    uniqueID: 3233192981
+    locked: 0
+  - name: Top
+    uniqueID: 3993089057
+    locked: 0

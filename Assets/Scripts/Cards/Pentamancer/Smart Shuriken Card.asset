@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fceb1343fde25c34fa309b2603dd53c8, type: 3}
+  m_Name: Smart Shuriken Card
+  m_EditorClassIdentifier: 
+  build: 15
+  cardBuildName: Pentamancer
+  cardName: Baphomet's Star
+  cardDescription: Summons a stronger pentagram that follows the mouse's position
+  cardDescriptionPtBr: "Invoca um pentagrama mais poderoso que segue a posi\xE7\xE3o do mouse"
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: e8744ea72baee79469c3bddfd2017cf3, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 3ceecc3d313614a45afc67ede4f640a6, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: 9310792829c2634458916050595a973b, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: 8f7a9cb4ebe14794f9a3718165a66e8e, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: c204ac4b9da489240bbb68e275e253b1, type: 2}
+    operation: 2
+    requiredActivations: 1
+  - card: {fileID: 11400000, guid: f91c8cbf5b52b284cb8f8f0053d7b52d, type: 2}
+    operation: 2
+    requiredActivations: 4
+  smartShurikenPrefab: {fileID: 4967796705418592186, guid: b2d69932d3606304f84332709827db2b, type: 3}

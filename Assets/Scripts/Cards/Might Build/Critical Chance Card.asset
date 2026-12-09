@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd323c65c95904d45983003e12a62351, type: 3}
+  m_Name: Critical Chance Card
+  m_EditorClassIdentifier: 
+  build: 3
+  cardBuildName: Might
+  cardName: Critical Chance
+  cardDescription: "Increases the critical hit chance\n\n(+{valueToIncrease}%)\n{currentValue}%
+    -> {nextValue}%"
+  cardDescriptionPtBr: "Aumenta a chance de acerto cr\xEDtico\n\n(+{valueToIncrease}%)\n{currentValue}%
+    -> {nextValue}%"
+  chance: 30
+  maxActivations: 5
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 733c8fda3a935904aa2d0cbba856eea1, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 10

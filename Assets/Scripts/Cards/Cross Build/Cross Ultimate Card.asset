@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45397f488788cd448a12610fea354372, type: 3}
+  m_Name: Cross Ultimate Card
+  m_EditorClassIdentifier: 
+  build: 22
+  cardBuildName: Fake Prophet
+  cardName: Ultimate Cross
+  cardDescription: Each time you hit the fake cross with the Sword, it counts as 3 hits
+  cardDescriptionPtBr: "Cada golpe da espada na cruz falsa contar\xE1 como 3 golpes"
+  chance: 1
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f06e1f87dffc36047b46885b6ab01904, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: f297adcad83b1254a8cfbb3379398e17, type: 2}
+    operation: 2
+    requiredActivations: 3
+  - card: {fileID: 11400000, guid: 73294205366ce3e42943994ec9d30226, type: 2}
+    operation: 2
+    requiredActivations: 4
+  - card: {fileID: 11400000, guid: babe789a5d5f849408f6f95127195c05, type: 2}
+    operation: 2
+    requiredActivations: 3

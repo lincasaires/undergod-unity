@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ba17a828af92744aac83263edaacc54, type: 3}
+  m_Name: Sword Ultimate Card
+  m_EditorClassIdentifier: 
+  build: 14
+  cardBuildName: Sword Master
+  cardName: Ultimate Sword
+  cardDescription: Each hit increases the Sword's damage by {valueToIncrease}% (up to
+    10 stacks) The stack count resets upon reaching 10
+  cardDescriptionPtBr: "O dano da espada aumenta {valueToIncrease}% a cada golpe (at\xE9 10 ac\xFAmulos) A contagem reinicia ao atingir 10"
+  chance: 1
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 29fe3b20b2c54e241a59bfff6f84af80, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 175fc1ff9f615cc4186870348fbb34ae, type: 2}
+    operation: 2
+    requiredActivations: 7
+  - card: {fileID: 11400000, guid: 38c1b1cbd285326428bdafe84b6257ff, type: 2}
+    operation: 2
+    requiredActivations: 4
+  percentageToIncrease: 50

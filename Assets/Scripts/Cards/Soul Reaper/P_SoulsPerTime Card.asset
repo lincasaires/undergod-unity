@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22ba1617e378744ca52ebd96a40e9af, type: 3}
+  m_Name: P_SoulsPerTime Card
+  m_EditorClassIdentifier: 
+  build: 19
+  cardBuildName: Soul Reaper
+  cardName: Time Reaper
+  cardDescription: 'Increases soul gathering by +{valueToIncrease} per minute survived
+
+
+    {currentValue}
+    -> {nextValue}'
+  cardDescriptionPtBr: 'Aumenta em +{valueToIncrease} a coleta de almas por minuto de sobreviv\xEAncia
+
+
+    {currentValue}
+    -> {nextValue}'
+  chance: 4
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 0
+  preRequisiteCards: []
+  baseSoulCost: 50
+  cardImage: {fileID: 267910230, guid: 5137f3e3cd349c84bb2463c096d383eb, type: 3}
+  cardMaterial: {fileID: 2100000, guid: 491e813b2f66b8e47a81963ef8630e7b, type: 2}
+  valueToIncrease: 5

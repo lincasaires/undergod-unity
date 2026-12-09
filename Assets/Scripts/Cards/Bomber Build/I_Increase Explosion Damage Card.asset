@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5ad49eec7283d54f802eb2a3ea87a89, type: 3}
+  m_Name: I_Increase Explosion Damage Card
+  m_EditorClassIdentifier: 
+  build: 1
+  cardBuildName: Bomber
+  cardName: Increase Explosion Damage
+  cardDescription: 'Increases explosion damage
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}%
+    -> {nextValue}%'
+  cardDescriptionPtBr: "Aumenta o dano das explos\xF5es\n\n(+{valueToIncrease}%)\n{currentValue}%
+    -> {nextValue}%"
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: d13cee4e620b03447999c73084e93720, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 100

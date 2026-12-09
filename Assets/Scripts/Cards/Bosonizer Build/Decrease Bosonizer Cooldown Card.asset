@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9835d2a1f8a8548479282cbf3faf73f7, type: 3}
+  m_Name: Decrease Bosonizer Cooldown Card
+  m_EditorClassIdentifier: 
+  build: 24
+  cardBuildName: Bosonizer
+  cardName: Crono Box
+  cardDescription: 'Decreases the cooldown of the Boson Box by {valueToIncrease}s
+
+
+    ({valueToIncrease}s)
+
+    {currentValue}s
+    -> {nextValue}s'
+  cardDescriptionPtBr: 'Reduz o tempo de recarga da Boson Box em {valueToIncrease}s
+
+
+    ({valueToIncrease}s)
+
+    {currentValue}s
+    -> {nextValue}s'
+  chance: 50
+  maxActivations: 4
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 3eb1c8aaa45b9244290b45b4474fc4cf, type: 2}
+    operation: 2
+    requiredActivations: 0
+  timeToDecrease: 1

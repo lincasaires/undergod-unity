@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41de40c0cd161fe499d85a0ff77340ea, type: 3}
+  m_Name: CriticalBleed Card
+  m_EditorClassIdentifier: 
+  build: 18
+  cardBuildName: Dreadspine
+  cardName: Critical Wound
+  cardDescription: Bleeding damage is always critical
+  cardDescriptionPtBr: "O dano de sangramento sempre ser\xE1 dano cr\xEDtico"
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f653fd69c58f9c045bd6bbb82dce5917, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: 804e3cfa02b23844ea406db0b98bdda3, type: 2}
+    operation: 2
+    requiredActivations: 2
+  - card: {fileID: 11400000, guid: 97ef6616a5ec0504f829257db44cdcba, type: 2}
+    operation: 2
+    requiredActivations: 2
+  - card: {fileID: 11400000, guid: 896c455862a380a418a632e95a3b9611, type: 2}
+    operation: 2
+    requiredActivations: 2
+  - card: {fileID: 11400000, guid: 73d0a1d6b8cfe674ab8121d3afd1e335, type: 2}
+    operation: 2
+    requiredActivations: 3

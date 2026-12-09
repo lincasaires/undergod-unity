@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edb1adcd332b34d4bb2c551bb7519adc, type: 3}
+  m_Name: Eclipse Card
+  m_EditorClassIdentifier: 
+  build: 17
+  cardBuildName: Vampire
+  cardName: Blood Moon
+  cardDescription: When your health reaches 100%, excess blood is stored in a void that damages enemies
+  cardDescriptionPtBr: "Quando sua vida chega a 100%, o excesso de sangue fica armazenado em um vazio que causa dano aos inimigos"
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: a54a1d7fff179834d903b67af2beaf79, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: bbe38e6094f945f40bf508d1ae936579, type: 2}
+    operation: 2
+    requiredActivations: 3
+  - card: {fileID: 11400000, guid: a9995ea4d7c5b42459a07848d41e75a6, type: 2}
+    operation: 2
+    requiredActivations: 4
+  - card: {fileID: 11400000, guid: a57e795f240c37b44bd8fd0f423c858c, type: 2}
+    operation: 2
+    requiredActivations: 3

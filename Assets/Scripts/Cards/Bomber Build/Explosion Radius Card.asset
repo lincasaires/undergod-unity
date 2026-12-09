@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a9c6e86f9e68be4e8fba4788fbd038c, type: 3}
+  m_Name: Explosion Radius Card
+  m_EditorClassIdentifier: 
+  build: 1
+  cardBuildName: Bomber
+  cardName: Explosion Radius
+  cardDescription: 'Increases the radius of all explosions
+
+
+    (+{valueToIncrease}r)
+
+    {currentValue}r
+    -> {nextValue}r'
+  cardDescriptionPtBr: "Aumenta a \xE1rea das explos\xF5es\n\n(+{valueToIncrease}r)\n{currentValue}r
+    -> {nextValue}r"
+  chance: 39
+  maxActivations: 2
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f620e40f8ff694d4e8047f20097a0291, type: 2}
+    operation: 2
+    requiredActivations: 0
+  radiusToIncrease: 5

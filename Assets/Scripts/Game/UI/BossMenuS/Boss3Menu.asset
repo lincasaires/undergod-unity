@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbc44d385c11426428ba9e2236a90eb2, type: 3}
+  m_Name: Boss3Menu
+  m_EditorClassIdentifier: 
+  bossName: Arach
+  bossMenuBgSprite: {fileID: 21300000, guid: 5e76ec3486d27554ea9e1f69a26fb1af, type: 3}
+  unlockedHabilitySprite: {fileID: 0}
+  habilityControlIndex: -1
+  unlockedHabilityKey: 0
+  unlockedHabilityName: Double Jump
+  unlockedHabilityDescription: This ability grants you the power to perform mid-air
+    jumps. You can use it after a regular jump or following the use of the "Blink"
+    ability!
+  menuDescription: Arach was a devotee of the Aberration Satyro, and he is coming
+    from afar to defeat you!

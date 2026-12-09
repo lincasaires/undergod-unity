@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27a4b1259008171468f88ab41b286e36, type: 3}
+  m_Name: Upgrade Attack Card
+  m_EditorClassIdentifier: 
+  cardName: Mighty
+  cardDescription: "+10% Attack Damage\n+10% Critical Damage \n+10% Critical Chance\n+10%
+    Double Damage"
+  rarity: 0
+  maxActivations: 3
+  cardSprite: {fileID: 21300000, guid: e76086d2f1fc8c9469592628c0a16df6, type: 3}
+  percentageToIncrease: 10

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86837e4cb1300bf4bb82b299152a31a7, type: 3}
+  m_Name: Enemy Shuriken Limit Card
+  m_EditorClassIdentifier: 
+  build: 15
+  cardBuildName: Pentamancer
+  cardName: Metamorphosis Limit
+  cardDescription: 'Increases the limit of pentagrams summoned by dead enemies
+
+
+    (+{valueToIncrease})
+
+    {currentValue}
+    -> {nextValue}'
+  cardDescriptionPtBr: 'Aumenta o limite de pentagramas invocados por inimigos mortos
+
+
+    (+{valueToIncrease})
+
+    {currentValue}
+    -> {nextValue}'
+  chance: 30
+  maxActivations: 2
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 3ceecc3d313614a45afc67ede4f640a6, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: e8744ea72baee79469c3bddfd2017cf3, type: 2}
+    operation: 2
+    requiredActivations: 0
+  qntToAdd: 6

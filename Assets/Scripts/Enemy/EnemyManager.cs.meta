@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 55df4fe73beda7b4abd33628a691f2e0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rb: {instanceID: 0}
+  - dieEffect: {instanceID: 0}
+  - dieLightningBolt: {fileID: 2278707706042469345, guid: 61b1c60a63155f246b0ce83073b05a3c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

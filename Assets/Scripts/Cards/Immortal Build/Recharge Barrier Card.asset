@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d70de442b722174398d2755bb8ba727, type: 3}
+  m_Name: Recharge Barrier Card
+  m_EditorClassIdentifier: 
+  build: 9
+  cardBuildName: Immortal
+  cardName: Guardian Angel
+  cardDescription: Whenever you take a hit, the next hit will deal no damage
+  cardDescriptionPtBr: "Sempre que receber um golpe, o pr\xF3ximo golpe n\xE3o causar\xE1 dano"
+  chance: 4
+  maxActivations: 1
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: c42e3057e7143ae4c8d062d68d531aa4, type: 2}
+    operation: 2
+    requiredActivations: 0
+  - card: {fileID: 11400000, guid: de5deebea06347f4fb0c176891548682, type: 2}
+    operation: 2
+    requiredActivations: 5
+  - card: {fileID: 11400000, guid: 014698fb0e3194c449cf79db30e9df9f, type: 2}
+    operation: 2
+    requiredActivations: 6

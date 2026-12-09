@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b69f4affebb12f449b7bc7adc09628af, type: 3}
+  m_Name: P_BaseDmg Card
+  m_EditorClassIdentifier: 
+  build: 19
+  cardBuildName: Soul Reaper
+  cardName: Base Damage
+  cardDescription: 'Permanently increases base damage by +{valueToIncrease}
+
+
+    {currentValue}%
+    -> {nextValue}%'
+  cardDescriptionPtBr: 'Aumenta o dano base em +{valueToIncrease} permanentemente
+
+
+    {currentValue}%
+    -> {nextValue}%'
+  chance: 4
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 0
+  preRequisiteCards: []
+  baseSoulCost: 100
+  cardImage: {fileID: -935597223, guid: 6c03a5108fc444947aff95b0ccea726b, type: 3}
+  cardMaterial: {fileID: 2100000, guid: 491e813b2f66b8e47a81963ef8630e7b, type: 2}
+  valueToIncrease: 5

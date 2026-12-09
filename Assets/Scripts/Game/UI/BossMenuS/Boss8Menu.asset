@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbc44d385c11426428ba9e2236a90eb2, type: 3}
+  m_Name: Boss8Menu
+  m_EditorClassIdentifier: 
+  bossName: Thundergeist
+  bossMenuBgSprite: {fileID: 21300000, guid: d6f120aef48095248802a91078b1970e, type: 3}
+  unlockedHabilitySprite: {fileID: 21300000, guid: 12a046aa9f433cd4ba1abdf5dc2430da, type: 3}
+  habilityControlIndex: 5
+  unlockedHabilityKey: 0
+  unlockedHabilityName: Lightning Bolt
+  unlockedHabilityDescription: This ability unleashes devastating damage and can
+    be summoned frequently. It is invoked at the position of the mouse cursor.
+  menuDescription: The King can hardly believe what he has just witnessed, such a
+    small creature destroying his most powerful soldier. He will now begin to send
+    his personal guard to destroy you once and for all!

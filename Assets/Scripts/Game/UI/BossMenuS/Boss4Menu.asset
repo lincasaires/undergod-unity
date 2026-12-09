@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbc44d385c11426428ba9e2236a90eb2, type: 3}
+  m_Name: Boss4Menu
+  m_EditorClassIdentifier: 
+  bossName: Satyro
+  bossMenuBgSprite: {fileID: 21300000, guid: d6f120aef48095248802a91078b1970e, type: 3}
+  unlockedHabilitySprite: {fileID: 21300000, guid: 45fb87ef455093f4f92de9465300f759, type: 3}
+  habilityControlIndex: -1
+  unlockedHabilityKey: 0
+  unlockedHabilityName: Quartz Spine
+  unlockedHabilityDescription: Sharp crystals have formed on your back, enemies that
+    come into contact with them will suffer significant damage.
+  menuDescription: Other aberrations have noticed your presence, they will come to
+    test your strength!

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f0a875ded8243143962cfa3bb37a391, type: 3}
+  m_Name: Summon 5 Shuriken Card
+  m_EditorClassIdentifier: 
+  cardName: Iron Spirit x5
+  cardDescription: Summons 5 shurikens to assist you
+  rarity: 0
+  maxActivations: 2
+  cardSprite: {fileID: 21300000, guid: 78955b7f394acd34ca519a794bf2e37e, type: 3}
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: f91c8cbf5b52b284cb8f8f0053d7b52d, type: 2}
+    operation: 2
+    requiredActivations: 4
+  shurikenPrefab: {fileID: 4967796705418592186, guid: 65de1145abb7ee14f92f6268da3646e6, type: 3}
+  qntToSummon: 5

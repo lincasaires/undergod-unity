@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7fc6d6932ed3cb4897d3bdf37f2bd5a, type: 3}
+  m_Name: ObliterateIncreaseSize Card
+  m_EditorClassIdentifier: 
+  build: 20
+  cardBuildName: Obliterator
+  cardName: Increase Size
+  cardDescription: 'Increases the size of the Obliterate explosion
+
+
+    (+{valueToIncrease}%)
+
+    {currentValue}%
+    -> {nextValue}%'
+  cardDescriptionPtBr: "Aumenta o tamanho da explos\xE3o\n\n(+{valueToIncrease}%)\n{currentValue}%
+    -> {nextValue}%"
+  chance: 25
+  maxActivations: 9
+  sumToBuildQntCards: 1
+  isInfinity: 0
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 0c5345029a769c0499901228cc094e8c, type: 2}
+    operation: 2
+    requiredActivations: 0
+  percentageToIncrease: 10

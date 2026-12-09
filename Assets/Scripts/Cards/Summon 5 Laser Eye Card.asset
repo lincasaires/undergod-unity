@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f814cf5c27761f24f9fe0eff9cf78eda, type: 3}
+  m_Name: Summon 5 Laser Eye Card
+  m_EditorClassIdentifier: 
+  cardName: Laser Spirit x3
+  cardDescription: Summons 3 laser eyes to assist you until you die
+  rarity: 0
+  maxActivations: 3
+  cardSprite: {fileID: 21300000, guid: 7616a0bad9392b842a5e77c78e9de16c, type: 3}
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 9cdb712c1d2bc8a4b8a1b3fced210866, type: 2}
+    operation: 2
+    requiredActivations: 3
+  laserEyePrefab: {fileID: 3619130207849193129, guid: ea1cc743d7fbb244786d602802aac862, type: 3}
+  qntToSummon: 3

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cd955eda7e92f0428549b501d455859, type: 3}
+  m_Name: I_Reroll Card
+  m_EditorClassIdentifier: 
+  build: 7
+  cardBuildName: Grinder
+  cardName: 'Reroll Store '
+  cardDescription: You get {valueToIncrease} more rerolls
+  cardDescriptionPtBr: Ganha +{valueToIncrease} rerolls
+  chance: 100
+  maxActivations: 999
+  sumToBuildQntCards: 0
+  isInfinity: 1
+  preRequisiteCards:
+  - card: {fileID: 11400000, guid: 2929fc3d3411c5f4e927db098e69204c, type: 2}
+    operation: 2
+    requiredActivations: 0
+  qntToIncrease: 5

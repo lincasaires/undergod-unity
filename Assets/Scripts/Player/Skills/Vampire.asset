@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 179a28b3ec5edbe4392c1d20fd0bfb82, type: 3}
+  m_Name: Vampire
+  m_EditorClassIdentifier: 
+  name: Leech
+  description: Drain life and deal 10% of enemie's hp
+  descriptionPtBr: Drena vida e causa 10% do hp do inimigo como dano
+  cooldownTime: 6
+  activeTime: 0.05
+  controlIndex: 9
+  unlockerBoss: 10
+  skillKey: 102
+  defaultSkillKey: 323
+  isEnabled: 0
+  isEnabledOnce: 0
+  isFixed: 0
+  sprite: {fileID: 21300000, guid: 7acd04a2bd99b90469ab055ec635faa8, type: 3}
+  skillBar: {fileID: 0}
+  activeSkillBar: {fileID: 0}
+  loadingSkillBar: {fileID: 0}
